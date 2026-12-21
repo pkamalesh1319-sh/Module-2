@@ -37,7 +37,8 @@ for i in range(n):
     print(" " * (n - i - 1), end="")
     for j in range(i + 1):
         print(math.comb(i, j), end=" ")
-    print()~~~
+    print()
+~~~
 
 ## Sample Output
 ~~~Test
